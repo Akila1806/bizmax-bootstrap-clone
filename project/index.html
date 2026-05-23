@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bizmax – Business & Finance</title>
+  <!-- Bootstrap 5.3 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <!-- Google Fonts — Roboto (headings) + Rubik (body) matching original theme exactly -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;900&family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <div class="loader-inner">
+    <div class="loader-spinner-wrap">
+      <!-- Spinning golden ring -->
+      <svg class="loader-ring" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="34" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="4"/>
+        <circle cx="40" cy="40" r="34" fill="none" stroke="#c9a84c" stroke-width="4"
+          stroke-dasharray="60 154" stroke-linecap="round"/>
+      </svg>
+      <!-- Golden arrow logo in center -->
+      <div class="loader-logo-center">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="18,3 33,30 3,30" fill="#c9a84c"/>
+          <polygon points="18,11 27,28 9,28" fill="#1a1f2e"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FIXED LEFT SOCIAL SIDEBAR -->
+<div class="social-sidebar">
+  <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+  <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+  <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+  <a href="#" aria-label="Website"><i class="bi bi-globe"></i></a>
+</div>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTop" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- ===== SECTION 1: TOP BAR ===== -->
+<div class="topbar">
+  <div class="container-fluid px-4">
+    <div class="row align-items-center">
+      <div class="col-md-8 col-12">
+        <span class="topbar-text">
+          <i class="bi bi-geo-alt-fill me-1"></i>Address: 3517 W. Gray St. Utica, Pennsylvania 57867
+          &nbsp;|&nbsp;
+          <i class="bi bi-envelope-fill me-1"></i>Email info@company.com
+        </span>
+      </div>
+      <div class="col-md-4 col-12 text-md-end">
+        <span class="topbar-links">
+          <a href="#">Help</a>
+          <span class="sep">|</span>
+          <a href="#">Support</a>
+          <span class="sep">|</span>
+          <a href="#">Contact</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 2: NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg bizmax-navbar" id="mainNav">
+  <div class="container-fluid px-4">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <span class="logo-icon">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="18,4 32,28 4,28" fill="#c9a84c"/>
+          <polygon points="18,10 28,26 8,26" fill="#1a1f2e" opacity="0.5"/>
+        </svg>
+      </span>
+      <span class="logo-text">BIZMAX</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">HOME <i class="bi bi-plus"></i></a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">SERVICES <i class="bi bi-plus"></i></a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">PORTFOLIO <i class="bi bi-plus"></i></a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">PAGES <i class="bi bi-plus"></i></a></li>
+        <li class="nav-item"><a class="nav-link" href="#blog">BLOG <i class="bi bi-plus"></i></a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">CONTACT <i class="bi bi-plus"></i></a></li>
+      </ul>
+      <!-- Right side -->
+      <div class="navbar-right d-flex align-items-center gap-3">
+        <button class="nav-search-btn" aria-label="Search"><i class="bi bi-search"></i></button>
+        <div class="nav-phone d-flex align-items-center gap-2">
+          <div class="phone-icon-circle"><i class="bi bi-telephone-fill"></i></div>
+          <div>
+            <div class="phone-label">Need help? Call us:</div>
+            <div class="phone-number">(+800) 1234 5678 90</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== SECTION 3: HERO SLIDER ===== -->
+<section class="hero-section" id="home">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active" style="background-image:url('assets/images/hero-1.jpg')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container-fluid px-5">
+          <div class="row align-items-center justify-content-center h-100">
+            <div class="col-lg-7 text-center" data-aos="fade-right" data-aos-duration="900">
+              <p class="hero-sub">This Week Only for World Premier</p>
+              <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
+              <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+              <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item" style="background-image:url('assets/images/hero-2.jpg')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container-fluid px-5">
+          <div class="row align-items-center justify-content-center h-100">
+            <div class="col-lg-7 text-center">
+              <p class="hero-sub">This Week Only for World Premier</p>
+              <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
+              <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+              <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item" style="background-image:url('assets/images/hero-3.jpg')">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container-fluid px-5">
+          <div class="row align-items-center justify-content-center h-100">
+            <div class="col-lg-7 text-center">
+              <p class="hero-sub">This Week Only for World Premier</p>
+              <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
+              <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+              <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Prev/Next stacked vertically on right -->
+    <div class="hero-nav-btns">
+      <button class="hero-nav-btn" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous"><i class="bi bi-arrow-left"></i></button>
+      <button class="hero-nav-btn" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next"><i class="bi bi-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4: TICKER STRIP ===== -->
+<div class="ticker-strip">
+  <div class="ticker-track">
+    <span>* CREATIVE BUSINESS &amp; FINANCE</span>
+    <span>* BUSINESS INSPIRED TEMPLATE</span>
+    <span>* INNOVATION CREATIVE DESIGN</span>
+    <span>* CREATIVE BUSINESS &amp; FINANCE</span>
+    <span>* CREATIVE BUSINESS &amp; FINANCE</span>
+    <span>* BUSINESS INSPIRED TEMPLATE</span>
+    <span>* INNOVATION CREATIVE DESIGN</span>
+    <span>* CREATIVE BUSINESS &amp; FINANCE</span>
+    <span>* CREATIVE BUSINESS &amp; FINANCE</span>
+    <span>* BUSINESS INSPIRED TEMPLATE</span>
+    <span>* INNOVATION CREATIVE DESIGN</span>
+    <span>* CREATIVE BUSINESS &amp; FINANCE</span>
+  </div>
+</div>
+
+<!-- ===== SECTION 5: SERVICES ===== -->
+<section class="services-section" id="services">
+  <div class="container-fluid px-4 px-lg-5">
+    <!-- Heading row -->
+    <div class="row align-items-end mb-5" data-aos="fade-up">
+      <div class="col-lg-6">
+        <span class="section-label">Our Service List</span>
+        <h2 class="section-heading">We Provide The Solution<br>For Our Clients</h2>
+      </div>
+      <div class="col-lg-6">
+        <p class="section-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+      </div>
+    </div>
+    <!-- 4 Service Cards -->
+    <div class="row g-4 mb-0">
+      <!-- Card 1 -->
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="0" data-aos-duration="600">
+        <div class="service-card active">
+          <div class="service-icon-box active">
+            <i class="bi bi-journal-text"></i>
+          </div>
+          <h5 class="service-title">Accounting and Bookkeeping</h5>
+          <p class="service-desc">Services related to financial record-keeping, bookkeeping, preparation.</p>
+          <div class="service-img">
+            <img src="assets/images/service-1.jpg" alt="Accounting" />
+          </div>
+          <a href="#" class="service-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="150" data-aos-duration="600">
+        <div class="service-card">
+          <div class="service-icon-box">
+            <i class="bi bi-bullseye"></i>
+          </div>
+          <h5 class="service-title">IT Support and Consulting</h5>
+          <p class="service-desc">Services related to financial record-keeping, bookkeeping, preparation.</p>
+          <div class="service-img">
+            <img src="assets/images/service-2.jpg" alt="IT Support" />
+          </div>
+          <a href="#" class="service-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="600">
+        <div class="service-card">
+          <div class="service-icon-box">
+            <i class="bi bi-megaphone"></i>
+          </div>
+          <h5 class="service-title">Marketing and Advertising</h5>
+          <p class="service-desc">Services related to financial record-keeping, bookkeeping, preparation.</p>
+          <div class="service-img">
+            <img src="assets/images/service-3.jpg" alt="Marketing" />
+          </div>
+          <a href="#" class="service-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="450" data-aos-duration="600">
+        <div class="service-card">
+          <div class="service-icon-box">
+            <i class="bi bi-people"></i>
+          </div>
+          <h5 class="service-title">Human Resources</h5>
+          <p class="service-desc">Services related to financial record-keeping, bookkeeping, preparation.</p>
+          <div class="service-img">
+            <img src="assets/images/service-4.jpg" alt="HR" />
+          </div>
+          <a href="#" class="service-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <!-- Banner strip -->
+    <div class="services-banner" data-aos="fade-up">
+      <span>Digital agency services built specifically for your business</span>
+      <a href="#contact" class="btn btn-golden-pill">Find More Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 6: ABOUT ===== -->
+<section class="about-section" id="about">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="row align-items-center g-5">
+      <!-- Left: Images -->
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="about-images">
+          <img class="about-img-main" src="assets/images/about-main.jpg" alt="Business meeting" />
+          <img class="about-img-secondary" src="assets/images/about-secondary.jpg" alt="Person at desk" />
+          <div class="about-badge">
+            <span class="badge-number" id="badgeCounter" data-target="40">0</span><span class="badge-plus">+</span>
+            <span class="badge-text">Work Experience</span>
+          </div>
+        </div>
+      </div>
+      <!-- Right: Content -->
+      <div class="col-lg-6" data-aos="fade-left">
+        <span class="section-label">About Us</span>
+        <h2 class="section-heading">Get Ready for Success with <span class="text-golden">Bizmax</span> Your Path to Growth.</h2>
+        <p class="section-desc mb-4">Providing legal advice, contract drafting, compliance assistance, intellectual property protection, and other legal support for businesses. Creating visual content, such as logos, brochures, infographics, and other branding materials.</p>
+        <!-- Progress bar -->
+        <div class="progress-item mb-4">
+          <div class="d-flex justify-content-between mb-1">
+            <span class="progress-label">Web development</span>
+            <span class="progress-pct">90%</span>
+          </div>
+          <div class="progress bizmax-progress">
+            <div class="progress-bar" role="progressbar" style="width:90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+          </div>
+        </div>
+        <!-- Two columns -->
+        <div class="row g-3 mb-4">
+          <div class="col-6">
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="bi bi-check-circle-fill"></i></div>
+              <div>
+                <h6 class="about-feature-title">Accounting and Bookkeeping</h6>
+                <p class="about-feature-desc">Services related to financial record-keeping, bookkeeping.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="bi bi-check-circle-fill"></i></div>
+              <div>
+                <h6 class="about-feature-title">Human Resources (HR) Consulting</h6>
+                <p class="about-feature-desc">Assistance with HR-related tasks such as recruitment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Buttons -->
+        <div class="d-flex align-items-center gap-3 flex-wrap">
+          <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
+          <div class="d-flex align-items-center gap-2">
+            <button class="play-btn" aria-label="Watch video"><i class="bi bi-play-fill"></i></button>
+            <span class="play-label">Watch the video</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 7: PORTFOLIO ===== -->
+<section class="portfolio-section" id="portfolio">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="row align-items-center mb-4" data-aos="fade-up">
+      <div class="col-lg-8">
+        <span class="section-label">Our Latest Project</span>
+        <h2 class="section-heading">Take a look our Completed Projects</h2>
+      </div>
+      <div class="col-lg-4 text-lg-end">
+        <div class="portfolio-nav-btns">
+          <button class="portfolio-nav-btn" id="portPrev" aria-label="Previous"><i class="bi bi-arrow-left"></i></button>
+          <button class="portfolio-nav-btn" id="portNext" aria-label="Next"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Full-width image strip -->
+  <div class="portfolio-strip" id="portfolioStrip">
+    <div class="portfolio-track" id="portfolioTrack">
+      <div class="portfolio-item">
+        <img src="assets/images/portfolio-1.jpg" alt="Portfolio 1" />
+        <div class="portfolio-overlay"><span>Business Strategy</span></div>
+      </div>
+      <div class="portfolio-item">
+        <img src="assets/images/portfolio-2.jpg" alt="Portfolio 2" />
+        <div class="portfolio-overlay"><span>Marketing</span></div>
+      </div>
+      <div class="portfolio-item">
+        <img src="assets/images/portfolio-3.jpg" alt="Portfolio 3" />
+        <div class="portfolio-overlay"><span>Consulting</span></div>
+      </div>
+      <div class="portfolio-item">
+        <img src="assets/images/portfolio-4.jpg" alt="Portfolio 4" />
+        <div class="portfolio-overlay"><span>HR Solutions</span></div>
+      </div>
+      <div class="portfolio-item">
+        <img src="assets/images/portfolio-1.jpg" alt="Portfolio 5" />
+        <div class="portfolio-overlay"><span>Finance</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 8: WHY CHOOSE US ===== -->
+<section class="why-section">
+  <div class="row g-0">
+    <!-- Left dark half -->
+    <div class="col-lg-6 why-left" data-aos="fade-right">
+      <span class="section-label">Why Choose Us</span>
+      <h2 class="section-heading text-white">Developing a <span class="text-golden">design that is easy</span> to use and navigate</h2>
+      <p class="section-desc text-white-50 mb-4">Providing legal advice, contract drafting, compliance assistance, intellectual property protection, and other legal support for businesses. Creating visual content, such as logos, brochures, infographics</p>
+      <div class="row g-3">
+        <div class="col-6">
+          <div class="why-feature">
+            <div class="why-icon"><i class="bi bi-display"></i></div>
+            <h6>Digital agency services</h6>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="why-feature">
+            <div class="why-icon"><i class="bi bi-feather"></i></div>
+            <h6>Creative digital agency</h6>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="why-feature">
+            <div class="why-icon"><i class="bi bi-cup-hot"></i></div>
+            <h6>Super expert developers</h6>
+          </div>
+        </div>
+        <div class="col-6">
+          <div class="why-feature">
+            <div class="why-icon"><i class="bi bi-brush"></i></div>
+            <h6>Creating a user friendly design</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Right image half -->
+    <div class="col-lg-6 why-right">
+      <img src="assets/images/why-us.jpg" alt="Team working" />
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 9: TESTIMONIALS ===== -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="row g-5 align-items-start">
+      <!-- Left col -->
+      <div class="col-lg-4" data-aos="fade-right">
+        <span class="section-label">Testimonial</span>
+        <h2 class="section-heading">What They're Saying?</h2>
+        <p class="section-desc">Providing legal advice, contract drafting, compliance assistance, intellectual property protection, and other legal support for businesses.</p>
+        <div class="testi-nav-btns mt-4">
+          <button class="testi-nav-btn" id="testiPrev" aria-label="Previous"><i class="bi bi-arrow-left"></i></button>
+          <button class="testi-nav-btn" id="testiNext" aria-label="Next"><i class="bi bi-arrow-right"></i></button>
+        </div>
+      </div>
+      <!-- Right: 3 cards -->
+      <div class="col-lg-8" data-aos="fade-left">
+        <div class="testi-cards-wrapper">
+          <div class="row g-4" id="testiCards">
+            <div class="col-md-4">
+              <div class="testi-card">
+                <div class="testi-avatar">
+                  <img src="assets/images/testi-1.jpg" alt="Max Lawrence" />
+                </div>
+                <div class="testi-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="testi-quote">I've been using [business name] for the past year and I'm so glad I did. Their products and services are top-notch and their customer service is amazing. I would highly recommend them to anyone</p>
+                <h6 class="testi-name">Max Lawrence</h6>
+                <span class="testi-role">Digital marketing</span>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="testi-card">
+                <div class="testi-avatar">
+                  <img src="assets/images/testi-2.jpg" alt="Darlene Robertson" />
+                </div>
+                <div class="testi-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p class="testi-quote">I've been using [business name] for the past year and I'm so glad I did. Their products and services are top-notch and their customer service is amazing. I would highly recommend them to anyone</p>
+                <h6 class="testi-name">Darlene Robertson</h6>
+                <span class="testi-role">Web design</span>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="testi-card">
+                <div class="testi-avatar">
+                  <img src="assets/images/testi-3.jpg" alt="Carol McCarthy" />
+                </div>
+                <div class="testi-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                </div>
+                <p class="testi-quote">I've been using [business name] for the past year and I'm so glad I did. Their products and services are top-notch and their customer service is amazing. I would highly recommend them to anyone</p>
+                <h6 class="testi-name">Carol McCarthy</h6>
+                <span class="testi-role">Product manager</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 10: TEAM ===== -->
+<section class="team-section" id="team">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-label">Meet Our Team Member</span>
+      <h2 class="section-heading">Meet the professional team<br>behind the success</h2>
+    </div>
+    <div class="team-stagger-row" data-aos="fade-up" data-aos-delay="100">
+      <!-- Member 1 (lower) -->
+      <div class="team-member team-lower">
+        <div class="team-img-wrap">
+          <img src="assets/images/team-1.jpg" alt="Team member 1" />
+        </div>
+        <div class="team-info">
+          <h5>James Anderson</h5>
+          <span>Senior Consultant</span>
+        </div>
+      </div>
+      <!-- Member 2 (higher/center) -->
+      <div class="team-member team-higher">
+        <div class="team-img-wrap">
+          <img src="assets/images/team-2.jpg" alt="Team member 2" />
+        </div>
+        <div class="team-info">
+          <h5>Sarah Mitchell</h5>
+          <span>CEO & Founder</span>
+        </div>
+      </div>
+      <!-- Member 3 (lower) -->
+      <div class="team-member team-lower">
+        <div class="team-img-wrap">
+          <img src="assets/images/team-3.jpg" alt="Team member 3" />
+        </div>
+        <div class="team-info">
+          <h5>Emily Chen</h5>
+          <span>Marketing Director</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 11: CONTACT ===== -->
+<section class="contact-section" id="contact">
+  <div class="row g-0">
+    <!-- Left dark -->
+    <div class="col-lg-6 contact-left" data-aos="fade-right">
+      <span class="section-label">Contact With Us</span>
+      <h2 class="section-heading text-white">Let's Work Together?</h2>
+      <p class="section-desc text-white-50 mb-5">Providing legal advice, contract drafting, compliance assistance, intellectual property protection, and other legal support for businesses.</p>
+      <div class="contact-info-items">
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+          <div>
+            <span class="contact-info-label">Have Any Question?</span>
+            <strong class="contact-info-value">+ 070 4531 9507</strong>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+          <div>
+            <span class="contact-info-label">Send Email</span>
+            <strong class="contact-info-value">bizmax@laralink.com</strong>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+          <div>
+            <span class="contact-info-label">Address</span>
+            <strong class="contact-info-value">Yewtree Cottage, Kings Pyon, HR4 8PZ</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Right form -->
+    <div class="col-lg-6 contact-right" style="background-image:url('assets/images/contact-bg.jpg')" data-aos="fade-left">
+      <div class="contact-form-card">
+        <h4 class="text-center fw-bold mb-4">Contact Us</h4>
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <input type="text" class="form-control bizmax-input" placeholder="Your Name" required aria-label="Your Name" />
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control bizmax-input" placeholder="Your Email" required aria-label="Your Email" />
+          </div>
+          <div class="mb-4">
+            <textarea class="form-control bizmax-input" rows="5" placeholder="Message" required aria-label="Message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-golden-pill w-100">Submit Now</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 12: BRAND LOGOS ===== -->
+<section class="brands-section">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="brands-row" data-aos="fade-up">
+      <div class="brand-item">
+        <i class="bi bi-shield-lock"></i>
+        <span>Secure IT</span>
+      </div>
+      <div class="brand-item">
+        <i class="bi bi-gem"></i>
+        <span>Miniopal</span>
+      </div>
+      <div class="brand-item">
+        <i class="bi bi-shield-check"></i>
+        <span>Secure IT</span>
+      </div>
+      <div class="brand-item">
+        <i class="bi bi-globe2"></i>
+        <span>Webklrak</span>
+      </div>
+      <div class="brand-item">
+        <i class="bi bi-vinyl"></i>
+        <span>Retro</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 13: BLOG ===== -->
+<section class="blog-section" id="blog">
+  <div class="container-fluid px-4 px-lg-5">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-label">Meet Our Team Member</span>
+      <h2 class="section-heading">Find Out Latest News and Articles</h2>
+    </div>
+    <div class="row g-4">
+      <!-- Blog 1 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="0" data-aos-duration="600">
+        <div class="blog-card">
+          <div class="blog-img">
+            <img src="assets/images/blog-1.jpg" alt="Blog 1" />
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="bi bi-person"></i> By: bizmax</span>
+              <span><i class="bi bi-calendar3"></i> July 30, 2023</span>
+              <span><i class="bi bi-chat"></i> 0 comments</span>
+            </div>
+            <h5 class="blog-title">Introducing the latest tech features for you</h5>
+            <p class="blog-excerpt">What services does your business provide? There are many variations of passages of Lorem Ipsum available.</p>
+            <div class="blog-footer">
+              <a href="#" class="blog-read-more">Read More</a>
+              <a href="#" class="blog-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Blog 2 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150" data-aos-duration="600">
+        <div class="blog-card">
+          <div class="blog-img">
+            <img src="assets/images/blog-2.jpg" alt="Blog 2" />
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="bi bi-person"></i> By: bizmax</span>
+              <span><i class="bi bi-calendar3"></i> July 30, 2023</span>
+              <span><i class="bi bi-chat"></i> 0 comments</span>
+            </div>
+            <h5 class="blog-title">The Honest Way to Achievement your goal!</h5>
+            <p class="blog-excerpt">What services does your business provide? There are many variations of passages of Lorem Ipsum available.</p>
+            <div class="blog-footer">
+              <a href="#" class="blog-read-more">Read More</a>
+              <a href="#" class="blog-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Blog 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="600">
+        <div class="blog-card">
+          <div class="blog-img">
+            <img src="assets/images/blog-3.jpg" alt="Blog 3" />
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta">
+              <span><i class="bi bi-person"></i> By: bizmax</span>
+              <span><i class="bi bi-calendar3"></i> July 30, 2023</span>
+              <span><i class="bi bi-chat"></i> 0 comments</span>
+            </div>
+            <h5 class="blog-title">How to Start your own Business with no Risk?</h5>
+            <p class="blog-excerpt">What services does your business provide? There are many variations of passages of Lorem Ipsum available.</p>
+            <div class="blog-footer">
+              <a href="#" class="blog-read-more">Read More</a>
+              <a href="#" class="blog-arrow-btn"><i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 14: FOOTER ===== -->
+<footer class="footer">
+  <!-- Footer Top Strip -->
+  <div class="footer-top-strip">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center text-md-start">
+          <span class="footer-strip-label">Have Any Question?</span>
+          <div class="footer-strip-value">+ 070 4531 9507</div>
+        </div>
+        <div class="col-md-4 text-center my-3 my-md-0">
+          <a class="footer-logo" href="#">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="18,4 32,28 4,28" fill="#c9a84c"/>
+            </svg>
+            <span>BIZMAX</span>
+          </a>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <span class="footer-strip-label">Send Email</span>
+          <div class="footer-strip-value">bizmax@laralink.com</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Main -->
+  <div class="footer-main">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row g-5">
+        <!-- Col 1: About -->
+        <div class="col-lg-4 col-md-6">
+          <p class="footer-about-text">We are a leading business consulting firm dedicated to helping organizations achieve their full potential through innovative strategies and expert guidance.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <!-- Col 2: Explore links -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-heading">Explore</h5>
+          <div class="row">
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#">Pricing Page</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#" class="text-golden">New Projects</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Col 3: Newsletter -->
+        <div class="col-lg-4 col-md-12">
+          <h5 class="footer-heading">Newsletter</h5>
+          <p class="footer-newsletter-desc">Subscribe to our newsletter and stay updated with the latest business insights and news.</p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+            <button class="btn-go" aria-label="Subscribe">GO</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <div class="container-fluid px-4 px-lg-5">
+      <p class="mb-0 text-center">Copyright &copy; 2026 Bizmax. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<!-- Custom JS -->
+<script src="assets/js/script.js"></script>
+</body>
+</html>
