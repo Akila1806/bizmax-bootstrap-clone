@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bizmax – Business & Finance</title>
+  <link rel="icon" type="image/png" href="https://bizmax-wp.laralink.com/wp-content/uploads/2023/07/favicon-2.png" />
   <!-- Bootstrap 5.3 -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
   <!-- Bootstrap Icons -->
@@ -24,29 +25,21 @@
   <div class="loader-inner">
     <div class="loader-spinner-wrap">
       <!-- Spinning golden ring -->
-      <svg class="loader-ring" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="40" cy="40" r="34" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="4"/>
-        <circle cx="40" cy="40" r="34" fill="none" stroke="#c9a84c" stroke-width="4"
-          stroke-dasharray="60 154" stroke-linecap="round"/>
+      <svg class="loader-ring" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(201,168,76,0.15)" stroke-width="4"/>
+        <circle cx="50" cy="50" r="44" fill="none" stroke="#c9a84c" stroke-width="4"
+          stroke-dasharray="70 207" stroke-linecap="round"/>
       </svg>
-      <!-- Golden arrow logo in center -->
+      <!-- Favicon image in center -->
       <div class="loader-logo-center">
-        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="18,3 33,30 3,30" fill="#c9a84c"/>
-          <polygon points="18,11 27,28 9,28" fill="#1a1f2e"/>
-        </svg>
+        <img src="https://bizmax-wp.laralink.com/wp-content/uploads/2023/07/favicon-2.png" alt="Bizmax" width="40" height="40" />
       </div>
     </div>
   </div>
 </div>
 
 <!-- FIXED LEFT SOCIAL SIDEBAR -->
-<div class="social-sidebar">
-  <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-  <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
-  <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-  <a href="#" aria-label="Website"><i class="bi bi-globe"></i></a>
-</div>
+
 
 <!-- SCROLL TO TOP -->
 <button id="scrollTop" aria-label="Scroll to top"><i class="bi bi-arrow-up"></i></button>
@@ -79,14 +72,10 @@
 <nav class="navbar navbar-expand-lg bizmax-navbar" id="mainNav">
   <div class="container-fluid px-4">
     <!-- Logo -->
-    <a class="navbar-brand" href="#">
-      <span class="logo-icon">
-        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <polygon points="18,4 32,28 4,28" fill="#c9a84c"/>
-          <polygon points="18,10 28,26 8,26" fill="#1a1f2e" opacity="0.5"/>
-        </svg>
-      </span>
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="https://bizmax-wp.laralink.com/wp-content/uploads/2023/07/favicon-2.png" alt="Bizmax" height="38" />
       <span class="logo-text">BIZMAX</span>
+    </a>
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -119,47 +108,48 @@
 
 <!-- ===== SECTION 3: HERO SLIDER ===== -->
 <section class="hero-section" id="home">
+  <!-- Social sidebar inside hero only -->
+  <div class="social-sidebar">
+    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+    <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    <a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+  </div>
   <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
     <div class="carousel-inner">
       <!-- Slide 1 -->
       <div class="carousel-item active" style="background-image:url('assets/images/hero-1.jpg')">
         <div class="hero-overlay"></div>
-        <div class="hero-content container-fluid px-5">
-          <div class="row align-items-center justify-content-center h-100">
-            <div class="col-lg-7 text-center" data-aos="fade-right" data-aos-duration="900">
-              <p class="hero-sub">This Week Only for World Premier</p>
-              <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
-              <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
-              <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
-            </div>
+        <div class="hero-content">
+          <div class="col-lg-6 col-md-8 text-start" data-aos="fade-right" data-aos-duration="900">
+            <p class="hero-sub">This Week Only for World Premier</p>
+            <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
+            <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+            <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
           </div>
         </div>
       </div>
       <!-- Slide 2 -->
       <div class="carousel-item" style="background-image:url('assets/images/hero-2.jpg')">
         <div class="hero-overlay"></div>
-        <div class="hero-content container-fluid px-5">
-          <div class="row align-items-center justify-content-center h-100">
-            <div class="col-lg-7 text-center">
-              <p class="hero-sub">This Week Only for World Premier</p>
-              <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
-              <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
-              <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
-            </div>
+        <div class="hero-content">
+          <div class="col-lg-6 col-md-8 text-start">
+            <p class="hero-sub">This Week Only for World Premier</p>
+            <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
+            <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+            <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
           </div>
         </div>
       </div>
       <!-- Slide 3 -->
       <div class="carousel-item" style="background-image:url('assets/images/hero-3.jpg')">
         <div class="hero-overlay"></div>
-        <div class="hero-content container-fluid px-5">
-          <div class="row align-items-center justify-content-center h-100">
-            <div class="col-lg-7 text-center">
-              <p class="hero-sub">This Week Only for World Premier</p>
-              <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
-              <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
-              <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
-            </div>
+        <div class="hero-content">
+          <div class="col-lg-6 col-md-8 text-start">
+            <p class="hero-sub">This Week Only for World Premier</p>
+            <h1 class="hero-title">Inventive and interested<br>in innovation</h1>
+            <p class="hero-desc">I have been a loyal customer of this auto parts company for years and I cannot recommend them enough. Their extensive selection of high-quality parts and accessories.</p>
+            <a href="#contact" class="btn btn-golden-pill">Get A Quote</a>
           </div>
         </div>
       </div>

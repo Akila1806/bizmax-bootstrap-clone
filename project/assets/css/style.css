@@ -111,8 +111,8 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
 
 .loader-spinner-wrap {
   position: relative;
-  width: 80px;
-  height: 80px;
+  width: 100px;
+  height: 100px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -122,8 +122,8 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
 .loader-ring {
   position: absolute;
   inset: 0;
-  width: 80px;
-  height: 80px;
+  width: 100px;
+  height: 100px;
   animation: loaderSpin 1.2s linear infinite;
   transform-origin: center;
 }
@@ -145,15 +145,19 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
 /* ============================================================
    FIXED LEFT SOCIAL SIDEBAR
    ============================================================ */
+/* ============================================================
+   FIXED LEFT SOCIAL SIDEBAR — hero section only (absolute)
+   ============================================================ */
 .social-sidebar {
-  position: fixed;
+  position: absolute;
   left: 0;
   top: 50%;
   transform: translateY(-50%);
-  z-index: 1000;
+  z-index: 10;
   display: flex;
   flex-direction: column;
-  gap: 0;
+  gap: 8px;
+  padding: 10px 12px;
 }
 .social-sidebar a {
   display: flex;
@@ -161,12 +165,22 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
   justify-content: center;
   width: 40px;
   height: 40px;
-  background: #1a1f2e;
+  border-radius: 50%;
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.5);
   color: #fff;
-  font-size: 16px;
-  transition: background 0.3s, color 0.3s;
+  font-size: 15px;
+  transition: background 0.3s, border-color 0.3s, color 0.3s;
 }
-.social-sidebar a:hover { background: #c9a84c; color: #fff; }
+.social-sidebar a:first-child {
+  background: #c9a84c;
+  border-color: #c9a84c;
+}
+.social-sidebar a:hover {
+  background: #c9a84c;
+  border-color: #c9a84c;
+  color: #fff;
+}
 
 /* ============================================================
    SCROLL TO TOP
@@ -298,12 +312,12 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
 /* ============================================================
    SECTION 3 — HERO SLIDER
    ============================================================ */
-.hero-section { position: relative; }
+.hero-section { position: relative; overflow: hidden; }
 
 .carousel-item {
   height: 620px;
   background-size: cover;
-  background-position: center;
+  background-position: center top;
   background-repeat: no-repeat;
   position: relative;
 }
@@ -311,7 +325,7 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, rgba(26,31,46,0.88) 50%, rgba(26,31,46,0.45) 100%);
+  background: linear-gradient(to right, rgba(26,31,46,0.82) 45%, rgba(26,31,46,0.3) 100%);
 }
 
 .hero-content {
@@ -321,6 +335,7 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
   display: flex;
   align-items: center;
   justify-content: flex-start;
+  padding-left: 100px;
 }
 
 .hero-sub {
@@ -334,21 +349,21 @@ a { text-decoration: none; color: inherit; transition: color 0.3s; }
 
 .hero-title {
   font-family: 'Roboto', sans-serif;
-  font-size: clamp(32px, 4.5vw, 55px);
+  font-size: clamp(36px, 4vw, 52px);
   font-weight: 700;
   color: #fff;
-  line-height: 1.15;
+  line-height: 1.2;
   margin-bottom: 20px;
 }
 
 .hero-desc {
   font-family: 'Rubik', sans-serif;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 400;
   color: rgba(255,255,255,0.75);
-  line-height: 30px;
-  max-width: 520px;
-  margin: 0 auto 32px auto;
+  line-height: 28px;
+  max-width: 480px;
+  margin: 0 0 32px 0;
 }
 
 /* Hero prev/next stacked vertically on right */
